@@ -1,1 +1,1 @@
-Welcome to the io_scene_xrm wiki!
+This wiki for the plugin houses information on what to expect with limitations and a quick 'n' dirty guide on how to get custom models up and running in any of the supported games.
