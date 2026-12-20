@@ -18,7 +18,7 @@ This wiki for the plugin houses information on what to expect with limitations a
 - [[Game Limitations]]: Read this first, It's what will crash or break your mod.
 - [[Custom Model Export Guide]]: The general steps for every game.
 - [[Angel of Darkness]]: Characters, bone data, attachments (eyes), morphs, animations, levels, static meshes.
-- [[Tomb Raider I-V]]: Models, Lara's parts, face rigs, animations, lip sync, levels.
+- [[Tomb Raider I‐V]]: Models, Lara's parts, face rigs, animations, lip sync, levels.
 - [[Legacy of Kain]]: Soul Reaver I-II and Defiance, remastered and original files.
 - [[Troubleshooting]]
 
